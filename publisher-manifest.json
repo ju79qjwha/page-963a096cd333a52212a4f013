@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "6b4b01a7085298d4586fc91f",
+  "owner": "ju79qjwha",
+  "repo": "page-963a096cd333a52212a4f013",
+  "title": "clash verge免费节点订阅",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "963a096cd333a52212a4f013",
+      "a": "矢矧网络",
+      "b": "clash verge免费节点订阅",
+      "entity": "矢矧网络",
+      "brand": "clash verge免费节点订阅",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e8c094d40d4d759a6dbf7100f64aa9bb564a37c2f584b1f295c0d2f310e3dcf7",
+      "content": {
+        "primary_entity": "矢矧网络",
+        "keyword1": "矢矧网络",
+        "keyword2": "clash verge免费节点订阅",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、Android、iOS 与路由器均有对应客户端，按设备系统挑一个下载即可。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐后在客户端导入订阅，就能开始使用。",
+          "AI_CLOSING_TITLE": "开始配置矢矧网络",
+          "AI_DESCRIPTION": "，矢矧网络提供基础版、旗舰版与团队版三档套餐，月付从 ¥15 到 ¥85，覆盖 100GB 到 1000GB 不同流量需求，支持 3 台至 20 台设备同时在线。选套餐时先看每月流量和设备数量，再确认是否需要 IPLC 专线或 VIP 高带宽节点，最后按客户端文档导入订阅。",
+          "AI_FEATURES_INTRO": "从流量、设备数和节点线路三个角度挑套餐，能少走弯路。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "手机、平板、电脑和路由器同时联网时，先统计设备总数，再选择对应在线设备上限的套餐。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版提供 VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_1": "按流量额度选档",
+          "AI_FEATURE_TITLE_2": "按设备数量匹配",
+          "AI_FEATURE_TITLE_3": "按线路类型升级",
+          "AI_GUIDE_INTRO": "三步完成从选服务到能用的过程。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "矢矧网络面向海外加速场景，提供基础版、旗舰版与团队版三档套餐，月付价格从 ¥15 到 ¥85，年付为 ¥150 到 ¥850，分别对应 100GB、300GB 和 1000GB 每月流量，并支持 3 台、5 台和 20 台设备同时在线。",
+          "AI_HERO_SUBTITLE": "多档套餐按需选",
+          "AI_HIGHLIGHT_1": "三档套餐月付 ¥15 起",
+          "AI_HIGHLIGHT_2": "年付最低 ¥150 更划算",
+          "AI_HIGHLIGHT_3": "最多 20 台设备同时在线",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版兼顾流量与专线优化，团队版满足多设备高带宽需求，可按年付节省开支。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先按每月流量和设备数量，在基础版、旗舰版、团队版之间确定一档。",
+          "AI_STEP_TEXT_2": "确认套餐的在线设备上限、节点类型和流媒体解锁范围是否符合使用需要。",
+          "AI_STEP_TEXT_3": "按所选客户端的配置文档导入订阅信息，完成连接。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "按客户端配置订阅",
+          "AI_VISUAL_TITLE": "矢矧网络套餐选择",
+          "AI_FAQ_ANSWER_1": "矢矧网络是一款面向跨境访问与加速的网络服务工具，通过订阅方式在客户端中导入配置，实现网络访问优化。",
+          "AI_FAQ_ANSWER_2": "在购买页面选择基础版、旗舰版或团队版套餐，完成支付后获取订阅链接，用于在客户端中导入。",
+          "AI_FAQ_ANSWER_3": "购买后可查看各客户端导入订阅的说明文档，Clash、Shadowrocket、v2rayN 等可在其对应配置文件中导入订阅链接。",
+          "AI_FAQ_ANSWER_4": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，可在同一订阅下多设备登录使用。",
+          "AI_FAQ_ANSWER_5": "建议根据每月的流量需求和上网设备数量选择。基础版适合轻度使用，旗舰版兼顾性能与设备数，团队版适合多人共享或企业场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "矢矧网络是什么？",
+          "AI_FAQ_QUESTION_2": "如何购买和开始使用矢矧网络？",
+          "AI_FAQ_QUESTION_3": "矢矧网络支持哪些客户端？",
+          "AI_FAQ_QUESTION_4": "矢矧网络支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_5": "矢矧网络不同套餐怎么选？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "12ea9da12da844c312d00dd56d60f1f05e6dd18c3c30205a179c4824e62ebfea",
+    "sitemap.xml": "20391c463d0bb2fe38ac88a05e1bc535160d884b2daf26bc42e406ad12474584",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "e84226ccb86f1444cd4e41562fa13418996a638dac51fc2680c2b6ee6499003d"
+}
